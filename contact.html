@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Contact - ALI ZAIB BHATTI Portfolio</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8em;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffc107;
+        }
+
+        section {
+            padding: 40px;
+            max-width: 700px;
+            margin: 20px auto;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            color: #007bff;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+
+        form {
+            margin-bottom: 30px;
+        }
+
+        fieldset {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        input[type="submit"] {
+            background-color: #28a745;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #218838;
+        }
+
+        .error-message {
+            color: #dc3545;
+            font-size: 0.875em;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            display: none;
+            font-weight: normal;
+        }
+
+        .error-message.show {
+            display: block;
+        }
+
+        input.error,
+        textarea.error {
+            border-color: #dc3545;
+            border-width: 2px;
+        }
+
+        section h3 {
+            color: #007bff;
+            margin-top: 30px;
+        }
+
+        section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        section ul li {
+            margin-bottom: 10px;
+        }
+
+        section ul li a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        section ul li a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer h3 {
+            color: #ffc107;
+            margin-top: 0;
+        }
+
+        footer ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        footer ul li a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        footer ul li a:hover {
+            color: #007bff;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>ALI ZAIB BHATTI</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Get In Touch</h2>
+        <p>
+            Feel free to reach out to me!
+        </p>
+
+        <form id="contactForm">
+            <fieldset>
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required><br>
+                <span class="error-message" id="nameError"></span>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br>
+                <span class="error-message" id="emailError"></span>
+
+                <label for="subject">Subject:</label><br>
+                <input type="text" id="subject" name="subject" required><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="6" cols="50"></textarea><br>
+                <span class="error-message" id="messageError"></span>
+
+                <input type="submit" value="Send Message">
+            </fieldset>
+        </form>
+
+        <h3>Other Ways to Reach Me</h3>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:alizaibbhattic@gmail.com">alizaibbhattic@gmail.com</a></li>
+            <li><strong>Phone:</strong> 03208784299</li>
+            <li><strong>Location:</strong> Lahore, Pakistan</li>
+            <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/alizaib-bhatti-3b38362a1/.">alizaib-bhatti</a>
+            </li>
+        </ul>
+
+    </section>
+
+    <footer>
+        <h3>Connect with Me</h3>
+        <ul>
+            <li><a href="https://linkedin.com/in/alizaib-bhatti-3b38362a1/. ">LinkedIn</a></li>
+            <li><a href="mailto:alizaibbhattic@gmail.com">Email</a></li>
+        </ul>
+    </footer>
+
+    <script>
+        const form = document.getElementById('contactForm');
+        const nameInput = document.getElementById('name');
+        const emailInput = document.getElementById('email');
+        const messageInput = document.getElementById('message');
+        const nameError = document.getElementById('nameError');
+        const emailError = document.getElementById('emailError');
+        const messageError = document.getElementById('messageError');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            let isValid = true;
+
+            if (nameInput.value.trim() === '') {
+                nameError.textContent = 'This field is required';
+                nameError.classList.add('show');
+                nameInput.classList.add('error');
+                isValid = false;
+            } else {
+                nameError.classList.remove('show');
+                nameInput.classList.remove('error');
+            }
+
+            if (emailInput.value.trim() === '') {
+                emailError.textContent = 'This field is required';
+                emailError.classList.add('show');
+                emailInput.classList.add('error');
+                isValid = false;
+            } else {
+                emailError.classList.remove('show');
+                emailInput.classList.remove('error');
+            }
+
+            if (messageInput.value.trim() === '') {
+                messageError.textContent = 'This field is required';
+                messageError.classList.add('show');
+                messageInput.classList.add('error');
+                isValid = false;
+            } else {
+                messageError.classList.remove('show');
+                messageInput.classList.remove('error');
+            }
+
+            if (isValid) {
+                alert('Thank you! Your message has been sent successfully.');
+                form.reset();
+            }
+        });
+    </script>
+</body>
+
+</html>

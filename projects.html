@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Projects - ALI ZAIB BHATTI Portfolio</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8em;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffc107;
+        }
+
+        section {
+            padding: 40px;
+            max-width: 1000px;
+            margin: 20px auto;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            color: #007bff;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        tr:hover {
+            background-color: #e9ecef;
+        }
+
+        .filter-controls {
+            margin-bottom: 20px;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .filter-controls h3 {
+            color: #007bff;
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        .filter-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .filter-btn {
+            padding: 8px 16px;
+            background-color: white;
+            border: 2px solid #007bff;
+            color: #007bff;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: all 0.3s;
+        }
+
+        .filter-btn:hover {
+            background-color: #007bff;
+            color: white;
+        }
+
+        .filter-btn.active {
+            background-color: #007bff;
+            color: white;
+        }
+
+        .project-row {
+            transition: opacity 0.3s;
+        }
+
+        .project-row.hidden {
+            display: none;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer h3 {
+            color: #ffc107;
+            margin-top: 0;
+        }
+
+        footer ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        footer ul li a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        footer ul li a:hover {
+            color: #007bff;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>ALI ZAIB BHATTI</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2>My Projects</h2>
+        <p>Here are some of the projects I've worked on to showcase my skills and experience in web development and AI.</p>
+
+        <div class="filter-controls">
+            <h3>Filter by Technology</h3>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="HTML">HTML</button>
+                <button class="filter-btn" data-filter="CSS">CSS</button>
+                <button class="filter-btn" data-filter="JavaScript">JavaScript</button>
+                <button class="filter-btn" data-filter="Bootstrap">Bootstrap</button>
+                <button class="filter-btn" data-filter="Python">Python</button>
+                <button class="filter-btn" data-filter="Groq LLM script">Groq LLM</button>
+                <button class="filter-btn" data-filter="API Integration">API Integration</button>
+            </div>
+        </div>
+
+        <table id="projectsTable">
+            <thead>
+                <tr>
+                    <th>Project Name</th>
+                    <th>Description</th>
+                    <th>Technologies Used</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="project-row" data-technologies="HTML CSS JavaScript Python ReactJS MySQL Firebase OpenAI API Hugging Face Google Speech-to-Text Chart.js Google Maps API ReportLab API Integration" data-name="AI-Based Women Safety, Reporting & Prevention System">
+                    <td>AI-Based Women Safety, Reporting & Prevention System</td>
+                    <td>A web and AI-based platform that helps women safely report harassment or threats. The system uses NLP to chat with users in Urdu or English, understand incidents, generate FIR reports, and connect them with nearby help centers.</td>
+                    <td>HTML, CSS, JavaScript, ReactJS, Python, MySQL, Firebase, OpenAI API, Hugging Face, Google Speech-to-Text, Chart.js, Google Maps API, ReportLab</td>
+                </tr>
+                <tr class="project-row" data-technologies="HTML CSS Bootstrap Python Groq LLM script" data-name="Medical Report Checker AI Chatbot">
+                    <td>Medical Report Checker AI Chatbot</td>
+                    <td>User uploads their reports then this chatbot tells details about them and helps them with any query.</td>
+                    <td>HTML, CSS, Bootstrap, Python, Groq LLM script</td>
+                </tr>
+                <tr class="project-row" data-technologies="HTML CSS JavaScript Bootstrap Python Groq LLM script" data-name="AI Website Scrapper">
+                    <td>AI Website Scrapper</td>
+                    <td>Provide the website link, and it will scrape the website and give the details of the website.</td>
+                    <td>HTML, CSS, JavaScript, Bootstrap, Python, Groq LLM script</td>
+                </tr>
+                <tr class="project-row" data-technologies="HTML CSS JavaScript API Integration Python Groq LLM script" data-name="RAG based AI Chatbot">
+                    <td>RAG based AI Chatbot</td>
+                    <td>A RAG (Retrieval-Augmented Generation) system chatbot combines search and AI writing. It first retrieves information from
+                        documents or databases, then generates an answer in natural language. This makes its replies more accurate and up to date.
+                    </td>
+                    <td>HTML, CSS, JavaScript, API Integration, Python, Groq LLM script</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer>
+        <h3>Connect with Me</h3>
+        <ul>
+            <li><a href="https://linkedin.com/in/alizaib-bhatti-3b38362a1/. ">LinkedIn</a></li>
+            <li><a href="mailto:alizaibbhattic@gmail.com">Email</a></li>
+        </ul>
+    </footer>
+
+    <script>
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectRows = document.querySelectorAll('.project-row');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+                
+                const filter = this.getAttribute('data-filter');
+                filterProjects(filter);
+            });
+        });
+
+        function filterProjects(filter) {
+            projectRows.forEach(row => {
+                if (filter === 'all') {
+                    row.classList.remove('hidden');
+                } else {
+                    const technologies = row.getAttribute('data-technologies');
+                    if (technologies && technologies.includes(filter)) {
+                        row.classList.remove('hidden');
+                    } else {
+                        row.classList.add('hidden');
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+
+</html>
